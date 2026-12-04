@@ -27,7 +27,7 @@
   "dependencies": {
     "clsx": "^2.1.1",
     "motion": "^12.43.0",
-    "next": "16.3.3",
+    "next": "16.4.6",
     "react": "19.2.7",
     "react-dom": "19.2.7",
     "tailwind-merge": "^3.6.0"
@@ -49,6 +49,6 @@
     "js-yaml": "4.3.1",
     "nanoid": "3.3.18",
     "postcss": "8.5.23",
-    "sharp": "0.35.3"
+    "sharp": "0.35.5"
   }
 }
