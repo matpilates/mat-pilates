@@ -11,7 +11,7 @@ const nextConfig: NextConfig = {
         headers: [
           {
             key: "Content-Security-Policy",
-            value: "frame-ancestors https://valmagraphic.com",
+            value: "frame-ancestors https://valmagraphic.com https://vntagencia.com",
           },
         ],
       },
