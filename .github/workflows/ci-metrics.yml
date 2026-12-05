@@ -1,8 +1,6 @@
 name: CI metrics
 
 on:
-  schedule:
-    - cron: "17 12 * * 1"
   workflow_dispatch:
 
 permissions:
